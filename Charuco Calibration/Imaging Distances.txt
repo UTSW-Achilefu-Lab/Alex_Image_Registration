@@ -1,0 +1,11 @@
+Each black or white square of the Charuco board ss 25/7 cm X 25/7 cm.   
+
+The Charuco board was moved away from the cameras during the image acquisition. 
+Multiple images were acquired at each of the positions P1, P2, ..., P6.
+P1: 38.2cm
+P2: 40.2cm
+P3: 40.2cm (board at an angle)
+P4: 43.0cm
+P5: 47.7cm
+P6: 52.7cm  
+ 
